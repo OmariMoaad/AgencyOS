@@ -70,6 +70,8 @@ async function video() {
   writeFileSync(`${frames}/list.txt`, list.map((f, i) => `file '${f.file}'\nduration ${Math.max(0.001, (list[i + 1]?.at ?? end) - f.at).toFixed(4)}`).join("\n") + `\nfile '${list.at(-1)!.file}'\n`);
   mkdirSync("docs/video", { recursive: true });
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", `${frames}/list.txt`, "-vf", "fps=30,scale=1920:1080:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-movflags", "+faststart", "docs/video/agencyos-demo.mp4"]);
+  // GitHub does not play an mp4 from the repo inside a README, so it shows this double-speed preview.
+  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", "docs/video/agencyos-demo.mp4", "-vf", "setpts=PTS/2,fps=8,scale=960:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle", "docs/video/agencyos-demo.gif"]);
   console.log(`${list.length} frames, ${(end - list[0]!.at).toFixed(1)} s`);
 }
 

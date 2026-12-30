@@ -2,9 +2,9 @@
 
 An internal operating system for a digital marketing agency: campaign performance, sales pipeline, company knowledge, call coaching and business alerts in one application.
 
-![Overview](docs/screenshots/overview.png)
+[![AgencyOS demo, sped up. Click for the full video](docs/video/agencyos-demo.gif)](docs/video/agencyos-demo.mp4)
 
-[Watch the 90-second demo](docs/video/agencyos-demo.mp4) · [Architecture](docs/architecture.md) · [Database](docs/database.md) · [Integrations](docs/integrations.md) · [AI](docs/ai-architecture.md)
+[Watch the full 87-second video](docs/video/agencyos-demo.mp4) · [Architecture](docs/architecture.md) · [Database](docs/database.md) · [Integrations](docs/integrations.md) · [AI](docs/ai-architecture.md)
 
 > **What is real and what is simulated.** The application, database, permissions, calculations, document search and alert rules are real. The data is fictional ("Brindlewick Digital" does not exist). Nine of the ten integrations are simulated. Slack has a real adapter that works once a webhook is set. AI features call Claude when a credential is set, and otherwise run in demo mode, which is labelled on every answer.
 
@@ -32,6 +32,8 @@ An agency's facts live in separate tools. Ad platforms each claim the same sale.
 | **Business Intelligence** | Eight configurable rules, alert history, notifications, daily and weekly reports, an analyst chat that shows its numbers. |
 | **Integrations** | Ten providers behind one adapter interface, with sync history and an honest status. |
 | **Team & Access, Settings** | Five roles, invitations, departments, targets, activity history. |
+
+![Overview](docs/screenshots/overview.png)
 
 | | |
 |---|---|
