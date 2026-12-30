@@ -1,0 +1,66 @@
+{
+  "strong-discovery": {
+    "summary": "A well-run discovery call. Priya found the real problem, two clinics short on patients with no way to see what works, before presenting anything, and left with a dated meeting that includes the second decision maker.",
+    "categories": [
+      { "category": "introduction", "score": 92, "rationale": "Clear agenda and a yes before moving on, exactly as the playbook asks.", "evidence": "If it fits we agree a next step. Sound fair?" },
+      { "category": "discovery", "score": 91, "rationale": "Seven open questions covering trigger, history, measurement, cost of inaction and decision makers.", "evidence": "What made you book this call now rather than three months ago?" },
+      { "category": "needs", "score": 94, "rationale": "The recap used Daniel's own words and asked for corrections.", "evidence": "Did I miss anything?" },
+      { "category": "objections", "score": 88, "rationale": "Asked what was behind the price concern and found fear of repeating a bad experience.", "evidence": "is it the amount itself, or the worry of paying again without seeing results?" },
+      { "category": "presentation", "score": 84, "rationale": "Only two services, both tied to the stated problem, with one similar client story.", "evidence": "Then I'd focus on two things." },
+      { "category": "clarity", "score": 87, "rationale": "Short turns and plain language throughout.", "evidence": null },
+      { "category": "persuasiveness", "score": 83, "rationale": "The cost of doing nothing was made concrete. The dental example could have included a result in patients.", "evidence": "That's a lot riding on it." },
+      { "category": "closing", "score": 93, "rationale": "Specific day and time, with the invite sent during the call.", "evidence": "Does Thursday at ten work?" },
+      { "category": "playbook", "score": 90, "rationale": "All steps followed in order. Budget was reached through past spend rather than asked directly.", "evidence": null }
+    ],
+    "strengths": ["Asked what six more months without change would cost", "Recapped the problem before presenting", "Brought the second decision maker into the next step", "Made no promise about results"],
+    "missed_opportunities": ["Did not ask what budget Daniel and Ingrid had in mind", "The dental group story had no patient or revenue figure", "Spoke more than the playbook advises. Daniel had room to say more during discovery"],
+    "objections": [{ "objection": "Ingrid will say it's too much", "handled": "well", "better_response": "Already strong. Adding the cost of closing one clinic next to the monthly fee would make the comparison easier for Ingrid." }],
+    "improvements": ["Ask for the budget range during discovery", "Prepare two client stories with numbers for healthcare"],
+    "follow_ups": ["Send the recap email within two hours", "Prepare a one-page plan for the two newer clinics", "Prepare a cost comparison for Ingrid before Thursday"],
+    "coaching_feedback": "Priya, this is the call to play for new closers. You let Daniel describe the problem fully and only then offered two things that fit. Next time ask about budget earlier, so the price does not come as news."
+  },
+  "rushed-pitch": {
+    "summary": "Marcus presented the full service list before learning about the business. Olivia named her real problem, abandoned carts, but it was not explored. The call ended without a next step.",
+    "categories": [
+      { "category": "introduction", "score": 45, "rationale": "Name and company were given, but there was no agenda and no check that it was a good time.", "evidence": "So you filled in our form about marketing, right?" },
+      { "category": "discovery", "score": 22, "rationale": "The only real question was about budget.", "evidence": "So what's your budget?" },
+      { "category": "needs", "score": 28, "rationale": "The cart problem was waved away instead of explored.", "evidence": "Yeah, that's very common, everybody has that." },
+      { "category": "objections", "score": 30, "rationale": "Price, past experience and the second decision maker all came up. None was explored.", "evidence": "I get it, but you have to see it as an investment." },
+      { "category": "presentation", "score": 38, "rationale": "A long list of services with no link to Olivia's shop.", "evidence": null },
+      { "category": "clarity", "score": 48, "rationale": "Friendly tone, but one very long turn made it hard to follow.", "evidence": null },
+      { "category": "persuasiveness", "score": 32, "rationale": "A guarantee replaced evidence.", "evidence": "Honestly you'll make it back in the first month or two, guaranteed." },
+      { "category": "closing", "score": 20, "rationale": "Ended with sending information, which the playbook rules out.", "evidence": "I'll send you some information by email then." },
+      { "category": "playbook", "score": 21, "rationale": "Broke three clear rules: services before discovery, guaranteed results, and a discount on the first call.", "evidence": "I could maybe do ten percent off if you decide this week." }
+    ],
+    "strengths": ["Called the lead quickly after the form", "Warm and approachable tone"],
+    "missed_opportunities": ["Olivia said people add to the cart and do not buy. That was the whole sale", "Did not ask what went wrong with the last agency", "Did not offer a call with Olivia's husband, who does the accounts"],
+    "objections": [
+      { "objection": "That's expensive for us. We're only three people.", "handled": "poorly", "better_response": "That makes sense. Before we talk price: how many carts are abandoned in a normal month, and what is an average order worth?" },
+      { "objection": "I worked with another agency last year and it didn't go well.", "handled": "poorly", "better_response": "I'm sorry to hear that. What happened, and what would you need to see to feel safe trying again?" },
+      { "objection": "I'd need to think about it and talk to my husband", "handled": "poorly", "better_response": "Of course. What will he want to know? Let's take 20 minutes with the three of us on Wednesday so he can ask directly." }
+    ],
+    "improvements": ["Ask six open questions before naming any service", "Never promise results or offer a discount on a first call", "End with a date, not with an email"],
+    "follow_ups": ["Call Olivia back and ask only about the abandoned carts", "Correct the guarantee in writing", "Offer a three-way call that includes her husband"],
+    "coaching_feedback": "Marcus, your energy is good and people like talking to you. The problem is order. Olivia told you exactly what hurts and the pitch ran over it. On your next three calls, do not mention a service until you have asked six questions and recapped the answers. Let's role-play the first five minutes this week."
+  },
+  "price-objection": {
+    "summary": "Leo handled a price comparison calmly, brought it back to the landing page problem and found a smaller starting scope. The close was soft: Farid will look at the proposal, but no date was agreed.",
+    "categories": [
+      { "category": "introduction", "score": 82, "rationale": "Clear purpose for the call and a check for agreement.", "evidence": "Is that okay?" },
+      { "category": "discovery", "score": 70, "rationale": "Good follow-up questions on the competing offer, few on what changed since the last call.", "evidence": "What does their offer include?" },
+      { "category": "needs", "score": 80, "rationale": "Returned to the conversion problem Farid had described before.", "evidence": "You told me last time that the landing page is where you lose people." },
+      { "category": "objections", "score": 84, "rationale": "Separated the price from the planned budget and compared scope instead of price.", "evidence": "Higher than another offer, or higher than you had planned?" },
+      { "category": "presentation", "score": 78, "rationale": "One relevant client story with a clear before and after.", "evidence": null },
+      { "category": "clarity", "score": 85, "rationale": "Short sentences and a memorable comparison.", "evidence": null },
+      { "category": "persuasiveness", "score": 79, "rationale": "Strong reasoning on the page, but the value was never put next to the fee.", "evidence": "So with their offer you'd buy more visitors for a page that loses ninety nine out of a hundred." },
+      { "category": "closing", "score": 52, "rationale": "Asked for the start date, then accepted a vague answer.", "evidence": "I'll send it this afternoon and talk to you soon." },
+      { "category": "playbook", "score": 70, "rationale": "Reduced scope rather than price, which follows policy. No dated next step, which does not.", "evidence": null }
+    ],
+    "strengths": ["Asked what the price was being compared with", "Reduced scope instead of offering a discount", "Used a story that matched the problem"],
+    "missed_opportunities": ["Farid has to defend the number to someone. Leo did not ask who", "No date was set for the decision"],
+    "objections": [{ "objection": "Another agency offered me two thousand nine hundred.", "handled": "well", "better_response": "Well handled. Next, ask who else needs to be convinced and offer a short comparison they can forward." }],
+    "improvements": ["Book the decision call before hanging up", "Ask who else is involved whenever someone has to defend a number"],
+    "follow_ups": ["Send the updated Starter proposal today", "Call Farid tomorrow to agree a decision date", "Send a one-page comparison of the two offers"],
+    "coaching_feedback": "Leo, you stayed calm on price and found a scope that works, which is hard to do. The last minute let it slip. When someone says 'send it and I'll look at it', answer with 'Happy to. When shall we go through it together?' and book it."
+  }
+}

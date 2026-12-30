@@ -1,0 +1,9 @@
+[00:00] Hi everyone, in this training I walk through how we audit a new client's Meta ad account before we touch anything.
+[00:18] First rule: ask for partner access, and take a screenshot of the current settings so we can always go back.
+[00:41] Start with tracking. Open Events Manager and check that the lead event fires once per form, not twice.
+[01:12] Double counted leads are the most common problem we see. It makes cost per lead look half of what it really is.
+[01:45] Next is structure. If you see more than five ad sets sharing a small budget, none of them leaves the learning phase.
+[02:20] Consolidate them. As a guide, each ad set should be able to get about fifty conversions a week.
+[02:58] Then look at creative fatigue. Sort by frequency. When frequency passes three on a cold audience and click-through rate falls, plan new creative.
+[03:35] Last step: write the findings in the audit template, with a red, amber or green mark for tracking, structure, creative and landing page.
+[04:05] The strategist presents the audit to the client in the first two weeks. Never send it by email without a call.
